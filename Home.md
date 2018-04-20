@@ -1,3 +1,5 @@
+[Second page](https://github.com/diegocasillasdev/dawn/wiki/second-page)
+
 # Installation
 
 ## Requirements
