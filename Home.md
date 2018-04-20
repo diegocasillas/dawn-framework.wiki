@@ -9,6 +9,7 @@ Dawn has the following requirements:
 * PHP 7.2.4 or newer
 ** PDO Extension
 * MySQL
+* Apache 2.4
 
 Note that it might work under older versions, but it has not been tested.
 
@@ -50,7 +51,7 @@ The code below is just an example. You can create the table as you wish. However
 
 Dawn offers 3 ways to handle sessions: cookie, php session and local storage.
 
-Edit the _config.php_ with your desired settings:
+Edit _config.php_ with your desired settings:
 
 ```php
 'session' => [
