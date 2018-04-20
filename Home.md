@@ -50,7 +50,7 @@ The code below is just an example. You can create the table as you wish. However
 
 Dawn offers 3 ways to handle sessions: cookie, php session and local storage.
 
-Edit the _config.php with your desired settings:
+Edit the _config.php_ with your desired settings:
 
 ```php
 'session' => [
